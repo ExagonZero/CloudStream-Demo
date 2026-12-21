@@ -8,7 +8,7 @@ import android.content.Context
 import com.lagradost.cloudstream3.plugins.CloudstreamPlugin
 import com.lagradost.cloudstream3.plugins.Plugin
 
-@CloudstreamPlugin
+
 class MuseIndonesia : MainAPI() {
     override var mainUrl = "https://www.youtube.com"
     override var name = "Muse Indonesia"
