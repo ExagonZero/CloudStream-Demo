@@ -18,7 +18,7 @@ class MuseIndonesia : MainAPI() {
         request: MainPageRequest
     ): HomePageResponse {
         val url = "$mainUrl/@MuseIndonesia/videos"
-        val doc = app.get(url).document()
+        val doc = app.get(url).document
 
         val items = doc.select("a#video-title")
             .mapNotNull { element ->
