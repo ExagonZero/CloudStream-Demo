@@ -74,6 +74,6 @@ subprojects {
     }
 }
 
-task&lt;Delete&gt;("clean") {
+task<;Delete>;("clean") {
     delete(rootProject.layout.buildDirectory)
 }
