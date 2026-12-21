@@ -30,7 +30,7 @@ class MuseIndonesia : MainAPI() {
 
                 newAnimeSearchResponse(title, link, TvType.Anime) {
                     posterUrl = element.parent()
-                        .selectFirst("img")
+                        ?.selectFirst("img")
                         ?.attr("src")
                 }
             }
