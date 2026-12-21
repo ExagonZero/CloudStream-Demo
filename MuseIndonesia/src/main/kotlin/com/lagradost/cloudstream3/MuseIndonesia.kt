@@ -63,3 +63,9 @@ class MuseIndonesia : MainAPI() {
     }
 }
 
+@CloudstreamPlugin
+class MuseIndonesiaPlugin : Plugin() {
+    override fun load(context: Context) {
+        registerMainAPI(MuseIndonesia())
+    }
+}
