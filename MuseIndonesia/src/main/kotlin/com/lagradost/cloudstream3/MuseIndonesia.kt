@@ -5,7 +5,7 @@ import com.lagradost.cloudstream3.utils.*
 import com.lagradost.cloudstream3.utils.AppUtils.parseJson
 import org.jsoup.Jsoup
 
-@Cloudstreamplugin
+@CloudstreamPlugin
 class MuseIndonesia : MainAPI() {
     override var mainUrl = "https://www.youtube.com"
     override var name = "Muse Indonesia"
